@@ -1,27 +1,20 @@
+```text
+======================================================================================
+██╗   ██╗██╗███╗   ██╗ █████╗ ██╗   ██╗ █████╗ ██╗  ██╗
+██║   ██║██║████╗  ██║██╔══██╗╚██╗ ██╔╝██╔══██╗██║ ██╔╝
+██║   ██║██║██╔██╗ ██║███████║ ╚████╔╝ ███████║█████╔╝
+╚██╗ ██╔╝██║██║╚██╗██║██╔══██║  ╚██╔╝  ██╔══██║██╔═██╗
+ ╚████╔╝ ██║██║ ╚████║██║  ██║   ██║   ██║  ██║██║  ██╗
+  ╚═══╝  ╚═╝╚═╝  ╚═══╝╚═╝  ╚═╝   ╚═╝   ╚═╝  ╚═╝╚═╝  ╚═╝
+======================================================================================
+[ SYSTEM STATUS: ONLINE ] [ NODE: VINAYAK-TIWARI ] [ SHELL: /bin/bash ]
+======================================================================================
+```
+
+<img src="assets/terminal-profile.svg" width="100%" alt="Vinayak Tiwari — ASCII portrait, KIIT CSE 2024–2028, AI engineering, full-stack development, and competitive programming. Email: vinayaktiwari732@gmail.com." />
+
 <div align="center">
 
-<!---img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=240&text=AKASH%20AGARWAL&fontSize=56&fontAlignY=50&fontColor=00F5FF&animation=twinkling&color=0:000000,40:001a1a,70:002f2f,100:000000" /--->
-<!-- <img src="https://raw.githubusercontent.com/Symmetry7/Symmetry7/main/banner.svg" width="100%" /> -->
-
-<picture>
-  <source
-    media="(prefers-color-scheme: dark)"
-    srcset="https://readme-typing-svg.herokuapp.com?font=Share+Tech+Mono&size=24&duration=2400&pause=800&color=FFFFFF&center=true&vCenter=true&width=980&lines=%24+boot+Vinayak.profile;Loading+Neural+Stack...;Full+Stack+Developer+%7C+AI+Engineer;Competitive+Programmer+%7C+System+Thinker;Welcome+to+my+Mini+World+🌏"
-  />
-  <source
-    media="(prefers-color-scheme: light)"
-    srcset="https://readme-typing-svg.herokuapp.com?font=Share+Tech+Mono&size=24&duration=2400&pause=800&color=111111&center=true&vCenter=true&width=980&lines=%24+boot+akash.profile;Loading+Neural+Stack...;Full+Stack+Developer+%7C+AI+Engineer;Competitive+Programmer+%7C+System+Thinker;Welcome+to+my+Mini+World+🌏"
-  />
-  <img
-    alt="Typing SVG"
-    src="https://readme-typing-svg.herokuapp.com?font=Share+Tech+Mono&size=24&duration=2400&pause=800&color=111111&center=true&vCenter=true&width=980&lines=%24+boot+akash.profile;Loading+Neural+Stack...;Full+Stack+Developer+%7C+AI+Engineer;Competitive+Programmer+%7C+System+Thinker;Welcome+to+my+Mini+World+🌏"
-  />
-</picture>
-<!-- <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="dark_mode.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="light_mode.svg" />
-  <img alt="Symmetry7's GitHub profile" src="dark_mode.svg" />
-</picture> -->
 <table align="center">
 <tr>
 <td align="center">
@@ -155,10 +148,15 @@
 
 ## `TECH-MATRIX`
 
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,nodejs,express,fastapi,flask,python,tensorflow,pytorch,mongodb,mysql,docker,aws,git,github,postman,vscode,vercel,cpp,c,java" />
-</div>
+| Stack | Technologies |
+| --- | --- |
+| Languages | Python, C++, C, JavaScript, TypeScript |
+| AI & LLMs | Azure OpenAI, Gemini API, LangChain, RAG, prompt engineering, context windows |
+| Retrieval & data | Azure AI Search, semantic search, vector embeddings, vector databases, PostgreSQL, MongoDB |
+| Web & APIs | FastAPI, Pydantic, Zod, React, Next.js, Supabase, Tailwind CSS |
+| Computer vision | PyTorch, YOLO11, OpenCV, ByteTrack, ONNX Runtime |
+| Cloud & tools | Docker, Kubernetes, AWS, Azure, Vercel, Git, VS Code |
+| Foundations | Data structures & algorithms, object-oriented programming, DevOps, generative AI |
 
 ## `TELEMETRY`
 
